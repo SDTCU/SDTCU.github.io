@@ -183,10 +183,16 @@ export const universities: University[] = [
   },
   {
     id: 29,
+    name: '山东职业学院',
+    logo: '/logos/sdp.webp',
+    contact: { qqGroup: '1126879859', description: '山职幻想乡村委会' }
+  },
+  {
+    id: 30,
     name: '添加你的学校',
     logo: '/logos/more.webp',
     contact: { qqGroup: '977015593', description: '请加入山高联群聊私信管理员添加' },
-    isPlaceholder: true
+    isPlaceholder: false
   },
 ];
 //
