@@ -1,4 +1,4 @@
-import{d as _,r as p,c as y,a as C,b as n,e as i,f as t,F as B,h as j,u as m,n as v,t as a,q as E,m as V,s as b,g,T as z}from"./vue-vendor-cb9697c1.js";import{r as h}from"./index-44c1eabf.js";import"./vendor-1d7af1e0.js";const c=[{id:1,title:"山东东方高校联合例会-齐鲁幻聚01",date:"2025年12月20日",location:"济南",status:"已结束",image:"/posters/qlhj01.webp",description:`山东东方高校联合会12月例会。
+import{d as _,r as p,c as y,a as C,b as n,e as i,f as t,F as B,h as j,u as m,n as v,t as a,q as E,m as V,s as b,g,T as z}from"./vue-vendor-cb9697c1.js";import{r as h}from"./index-8bcf2388.js";import"./vendor-1d7af1e0.js";const c=[{id:1,title:"山东东方高校联合例会-齐鲁幻聚01",date:"2025年12月20日",location:"济南",status:"已结束",image:"/posters/qlhj01.webp",description:`山东东方高校联合会12月例会。
 群聊：977015593 
  活动视频：
 东方赛马：https://www.bilibili.com/video/BV1jhB7BzEoo/
